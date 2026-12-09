@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2a4a"/>
+      <stop offset="1" stop-color="#1b6ca8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <!-- hub: rounded puck with a signal dot -->
+  <rect x="270" y="150" width="260" height="150" rx="40" fill="#f4f8fc"/>
+  <circle cx="400" cy="225" r="34" fill="#1b6ca8"/>
+  <circle cx="400" cy="225" r="12" fill="#ffd166"/>
+  <!-- IR/RF waves -->
+  <g fill="none" stroke="#7fd1ff" stroke-width="10" stroke-linecap="round">
+    <path d="M300 110 Q400 50 500 110"/>
+    <path d="M335 128 Q400 90 465 128"/>
+  </g>
+  <text x="400" y="400" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">LinkNLink</text>
+  <text x="400" y="450" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#bfe3ff">Temperature · Humidity · Motion · IR/RF</text>
+</svg>
