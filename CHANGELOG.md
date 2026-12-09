@@ -12,6 +12,17 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the LinkNLink integration, created from the Gladys JavaScript template.
+- LinkNLink hubs controlled locally over UDP: one device per hub with temperature, humidity and motion.
+- Scene triggers `motion_detected` and `hub_offline`; scene actions `send_code`, `learn_code` and `refresh_sensors` (IR/RF remote).
+- `hubs_status` dashboard widget and a "Test the connection" button in the configuration.
+- Manifest texts and documentation in English, French, German and Spanish.
+
+### Removed
+
+- The template demo devices (weather station, light, plug, camera, switch, motion simulator) and their tests.
+
+### Changed
+
+- `@gladysassistant/integration-sdk` is already at its latest version (0.16.1): no upgrade needed.
 
 [Unreleased]: https://github.com/gboulvin/gladys-linknlink/commits/main
