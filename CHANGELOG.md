@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-09
+
 ### Added
 
 - LinkNLink hubs controlled locally over UDP: one device per hub with temperature, humidity and motion.
@@ -25,4 +27,5 @@ the notes of the version's GitHub Release.
 
 - `@gladysassistant/integration-sdk` is already at its latest version (0.16.1): no upgrade needed.
 
-[Unreleased]: https://github.com/gboulvin/gladys-linknlink/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-linknlink/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-linknlink/releases/tag/v1.1.0
