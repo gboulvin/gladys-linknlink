@@ -1,16 +1,18 @@
 {
   "manifest_version": 1,
   "type": "device",
-  "name": "Demo Devices Template",
+  "name": "LinkNLink",
   "description": {
-    "en": "Starter template showing sensors, a switch, a dimmable light and a smart plug.",
-    "fr": "Template de démarrage : capteurs, interrupteur, lampe variable et prise connectée."
+    "en": "LinkNLink hubs and sensors: IR/RF remote, temperature, humidity, motion",
+    "fr": "Intégration LinkNLink pour Gladys Assistant.",
+    "de": "LinkNLink-Integration für Gladys Assistant.",
+    "es": "Integración de LinkNLink para Gladys Assistant."
   },
   "version": "1.0.0",
-  "docker_image": "ghcr.io/gladysassistant/integration-template-js:1.0.0",
+  "docker_image": "ghcr.io/gboulvin/gladys-linknlink:1.0.0",
   "gladys_version": ">=5.1.0",
-  "cover_image": "https://raw.githubusercontent.com/GladysAssistant/integration-template-js/master/cover.png",
-  "categories": ["lighting", "security", "environment"],
+  "cover_image": "https://raw.githubusercontent.com/gboulvin/gladys-linknlink/main/cover.png",
+  "categories": ["protocols"],
   "transports": ["local", "cloud"],
   "config_schema": [
     {
